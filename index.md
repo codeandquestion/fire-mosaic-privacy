@@ -8,7 +8,7 @@ title: Fire Mosaic 개인정보처리방침 · Privacy Policy
 
 시행일: 2026년 12월 19일 · [English](#en)
 
-Fire Mosaic(AI 개인정보 안심이, 이하 "앱")는 개인 개발자 code_and_question이 배포하는 Windows 프로그램입니다. 엑셀 자료를 AI에 올리기 전에 개인정보를 줄인 사본을 만듭니다. 이 방침은 Microsoft Store에서 받은 앱과, 같은 앱의 설치판·포터블판에 적용됩니다.
+Fire Mosaic(AI 개인정보 안심이, 이하 "앱")는 개인 개발자 code_and_question이 배포하는 Windows 프로그램입니다. 엑셀 자료를 AI에 올리기 전에 개인정보를 줄인 사본을 만듭니다. 이 방침은 Microsoft Store에서 받은 앱과, 같은 앱의 기본판 설치판·포터블판에 적용됩니다. 파일 이름에 `-AI`가 붙은 AI판은 이 방침의 대상이 아닙니다.
 
 ## 1. 개인정보를 수집하지 않습니다
 
@@ -65,7 +65,7 @@ Fire Mosaic(AI 개인정보 안심이, 이하 "앱")는 개인 개발자 code_an
 
 Effective: December 19, 2026 · [한국어](#ko)
 
-Fire Mosaic (AI 개인정보 안심이, "the app") is a Windows program distributed by the individual developer code_and_question. It makes copies of spreadsheets with personal information reduced, before they are uploaded to an AI service. This policy applies to the app from the Microsoft Store and to the installer and portable versions of the same app.
+Fire Mosaic (AI 개인정보 안심이, "the app") is a Windows program distributed by the individual developer code_and_question. It makes copies of spreadsheets with personal information reduced, before they are uploaded to an AI service. This policy applies to the app from the Microsoft Store and to the basic installer and portable versions of the same app. It does not cover the AI edition, whose file names contain `-AI`.
 
 ## 1. No personal information is collected
 
